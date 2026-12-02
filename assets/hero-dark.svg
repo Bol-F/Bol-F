@@ -18,7 +18,7 @@
   </defs>
 
   <rect x="12" y="12" width="936" height="220" rx="22" fill="url(#bg)" stroke="#263244" filter="url(#shadow)"/>
-  <rect x="12" y="12" width="936" height="4" rx="2" fill="url(#accent)"/>
+  <rect x="34" y="10" width="892" height="4" rx="2" fill="url(#accent)"/>
 
   <!-- Identity -->
   <text x="54" y="72" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="37" font-weight="750" letter-spacing="-0.8" fill="#f0f6fc">Firdavs Baliyev</text>
@@ -37,7 +37,7 @@
   </g>
 
   <!-- Focus card -->
-  <rect x="558" y="48" width="342" height="148" rx="16" fill="#101722" stroke="#2b3546"/>
+  <rect x="558" y="42" width="342" height="164" rx="16" fill="#101722" stroke="#2b3546"/>
   <text x="584" y="79" font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#6e7681">CURRENT FOCUS</text>
   <line x1="584" y1="92" x2="874" y2="92" stroke="#30363d"/>
 
@@ -55,7 +55,7 @@
 
   <text x="584" y="158" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#8b949e">Hands-on labs, CTFs and real projects.</text>
 
-  <g transform="translate(584 179)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" font-weight="600">
+  <g transform="translate(584 170)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" font-weight="600">
     <rect x="0" y="0" width="66" height="24" rx="7" fill="#12223d" stroke="#294b7a"/>
     <text x="33" y="16" text-anchor="middle" fill="#7db6ff">PYTHON</text>
     <rect x="74" y="0" width="68" height="24" rx="7" fill="#151c27" stroke="#2b3546"/>
