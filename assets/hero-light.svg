@@ -30,7 +30,7 @@
       <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/>
     </filter>
     <filter id="cardshadow" x="-10%" y="-15%" width="120%" height="140%">
-      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#312e81" flood-opacity="0.08"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.22"/>
     </filter>
   </defs>
 
@@ -56,24 +56,27 @@
     <text x="154" y="0">TUIT · Cybersecurity</text>
   </g>
 
-  <!-- Current focus card -->
-  <rect x="558" y="38" width="342" height="172" rx="16" fill="#ffffff" stroke="#d9dff0" filter="url(#cardshadow)"/>
-  <text x="584" y="68" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.45" fill="#6b7f9e">CURRENT FOCUS</text>
-  <line x1="584" y1="80" x2="874" y2="80" stroke="#e2e8f0"/>
+  <!-- Current focus: terminal window -->
+  <g font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace">
+    <rect x="558" y="36" width="342" height="176" rx="14" fill="#0f172a" stroke="#1e293b" filter="url(#cardshadow)"/>
+    <path d="M558 66 V50 a14 14 0 0 1 14 -14 H886 a14 14 0 0 1 14 14 V66 Z" fill="#1a2336"/>
+    <circle cx="580" cy="51" r="5" fill="#ff5f57"/>
+    <circle cx="597" cy="51" r="5" fill="#febc2e"/>
+    <circle cx="614" cy="51" r="5" fill="#28c840"/>
+    <text x="729" y="55" text-anchor="middle" font-size="11" font-weight="600" fill="#7c8aa5">firdavs@tuit: ~/focus</text>
 
-  <g font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#1e293b">
-    <rect x="584" y="96" width="8" height="8" rx="2.5" fill="#2563eb"/>
-    <text x="603" y="105">Network security &amp; Linux</text>
-    <rect x="584" y="120" width="8" height="8" rx="2.5" fill="#4f46e5"/>
-    <text x="603" y="129">CTFs &amp; traffic analysis</text>
-    <rect x="584" y="144" width="8" height="8" rx="2.5" fill="#7c3aed"/>
-    <text x="603" y="153">Django &amp; secure APIs</text>
-  </g>
+    <text x="580" y="92" font-size="13" font-weight="600"><tspan fill="#34d399">$</tspan><tspan fill="#e2e8f0" dx="8">cat focus.txt</tspan></text>
 
-  <!-- Availability -->
-  <g transform="translate(584 170)">
-    <rect x="0" y="0" width="252" height="26" rx="13" fill="#ecfdf5" stroke="#a7f3d0"/>
-    <circle cx="15" cy="13" r="4" fill="#10b981"/>
-    <text x="27" y="17.2" font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="650" fill="#047857">Open to cybersecurity internships</text>
+    <g font-size="13" font-weight="500" fill="#cbd5e1">
+      <text x="580" y="116"><tspan fill="#60a5fa" font-weight="700">&gt;</tspan><tspan dx="9">Network security &amp; Linux</tspan></text>
+      <text x="580" y="138"><tspan fill="#818cf8" font-weight="700">&gt;</tspan><tspan dx="9">CTFs &amp; traffic analysis</tspan></text>
+      <text x="580" y="160"><tspan fill="#c084fc" font-weight="700">&gt;</tspan><tspan dx="9">Django &amp; secure APIs</tspan></text>
+    </g>
+
+    <line x1="580" y1="174" x2="878" y2="174" stroke="#1e293b"/>
+    <circle cx="584" cy="191" r="4" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="597" y="195.5" font-size="12" font-weight="600" fill="#34d399">Open to cybersecurity internships</text>
   </g>
 </svg>
