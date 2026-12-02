@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="244" viewBox="0 0 960 244" role="img" aria-labelledby="title desc">
-  <title id="title">Firdavs Baliyev — Python Backend Developer and Applied AI/ML</title>
+  <title id="title">Firdavs Baliyev — Cybersecurity Student and Python Backend Developer</title>
   <desc id="desc">Modern professional GitHub profile banner.</desc>
 
   <defs>
@@ -22,12 +22,12 @@
 
   <!-- Identity -->
   <text x="54" y="72" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="37" font-weight="750" letter-spacing="-0.8" fill="#f0f6fc">Firdavs Baliyev</text>
-  <text x="55" y="104" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="650" fill="#c9d1d9">Python Backend Developer · Applied AI/ML</text>
-  <text x="55" y="133" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" fill="#8b949e">Django · PostgreSQL · REST APIs · Data Workflows · MLOps</text>
+  <text x="55" y="104" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="650" fill="#c9d1d9">Cybersecurity Student · Python Backend Developer</text>
+  <text x="55" y="133" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" fill="#8b949e">Network Security · Linux · Django · FastAPI · PostgreSQL</text>
 
   <line x1="55" y1="153" x2="503" y2="153" stroke="#30363d"/>
 
-  <text x="55" y="180" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#8b949e">Building reliable backend systems and practical AI products.</text>
+  <text x="55" y="180" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#8b949e">Building secure, reliable backend systems.</text>
 
   <g transform="translate(55 207)">
     <circle cx="4" cy="-4" r="4" fill="#3fb950"/>
@@ -42,18 +42,18 @@
   <line x1="584" y1="92" x2="874" y2="92" stroke="#30363d"/>
 
   <g font-family="JetBrains Mono, Fira Code, Consolas, monospace" font-size="15" font-weight="650" fill="#58a6ff">
-    <text x="584" y="128" opacity="1">Django + production APIs
+    <text x="584" y="128" opacity="1">Network security + Linux
       <animate attributeName="opacity" values="1;1;0;0;0;0" keyTimes="0;0.26;0.32;0.92;0.97;1" dur="9s" repeatCount="indefinite"/>
     </text>
-    <text x="584" y="128" opacity="0">Data pipelines + PostgreSQL
+    <text x="584" y="128" opacity="0">CTFs + traffic analysis
       <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.30;0.36;0.59;0.65;1" dur="9s" repeatCount="indefinite"/>
     </text>
-    <text x="584" y="128" opacity="0">PyTorch + ML delivery
+    <text x="584" y="128" opacity="0">Django + secure APIs
       <animate attributeName="opacity" values="0;0;0;0;1;1" keyTimes="0;0.58;0.64;0.88;0.94;1" dur="9s" repeatCount="indefinite"/>
     </text>
   </g>
 
-  <text x="584" y="158" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#8b949e">From architecture and testing to deployment.</text>
+  <text x="584" y="158" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#8b949e">Hands-on labs, CTFs and real projects.</text>
 
   <g transform="translate(584 179)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" font-weight="600">
     <rect x="0" y="0" width="66" height="24" rx="7" fill="#12223d" stroke="#294b7a"/>
@@ -61,6 +61,6 @@
     <rect x="74" y="0" width="68" height="24" rx="7" fill="#151c27" stroke="#2b3546"/>
     <text x="108" y="16" text-anchor="middle" fill="#c3ccda">DJANGO</text>
     <rect x="150" y="0" width="82" height="24" rx="7" fill="#151c27" stroke="#2b3546"/>
-    <text x="191" y="16" text-anchor="middle" fill="#c3ccda">PYTORCH</text>
+    <text x="191" y="16" text-anchor="middle" fill="#c3ccda">LINUX</text>
   </g>
 </svg>
