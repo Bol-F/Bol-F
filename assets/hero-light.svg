@@ -1,76 +1,79 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="244" viewBox="0 0 960 244" role="img" aria-labelledby="title desc">
   <title id="title">Firdavs Baliyev — Cybersecurity Student and Python Backend Developer</title>
-  <desc id="desc">Modern light GitHub profile banner with security and backend focus.</desc>
+  <desc id="desc">Light GitHub profile banner with security and backend focus.</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f5f8fc"/>
-      <stop offset="0.52" stop-color="#f7f9ff"/>
-      <stop offset="1" stop-color="#f4f1ff"/>
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#f8fafd"/>
+      <stop offset="1" stop-color="#f1f3fe"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#3b82f6"/>
-      <stop offset="0.52" stop-color="#6366f1"/>
-      <stop offset="1" stop-color="#9333ea"/>
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="0.52" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#7c3aed"/>
     </linearGradient>
-    <linearGradient id="arc" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#93c5fd" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#c084fc" stop-opacity="0.24"/>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#6366f1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.34"/>
     </linearGradient>
+    <mask id="dotmask">
+      <rect x="480" y="12" width="468" height="220" fill="url(#fade)"/>
+    </mask>
+    <clipPath id="panel">
+      <rect x="12" y="12" width="936" height="220" rx="22"/>
+    </clipPath>
     <filter id="shadow" x="-10%" y="-15%" width="120%" height="135%">
-      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.10"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <filter id="cardshadow" x="-10%" y="-15%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#312e81" flood-opacity="0.08"/>
     </filter>
   </defs>
 
   <!-- Main panel -->
-  <rect x="12" y="12" width="936" height="220" rx="22" fill="url(#bg)" stroke="#cfd8e6" filter="url(#shadow)"/>
-  <rect x="32" y="12" width="896" height="4" rx="2" fill="url(#accent)"/>
-
-  <!-- Soft decorative elements -->
-  <g opacity="0.55">
-    <circle cx="903" cy="184" r="78" fill="none" stroke="url(#arc)" stroke-width="20"/>
-    <circle cx="903" cy="184" r="48" fill="none" stroke="url(#arc)" stroke-width="12"/>
-  </g>
-  <g fill="#8b92ff" opacity="0.52">
-    <circle cx="878" cy="48" r="2"/><circle cx="892" cy="48" r="2"/><circle cx="906" cy="48" r="2"/><circle cx="920" cy="48" r="2"/>
-    <circle cx="878" cy="62" r="2"/><circle cx="892" cy="62" r="2"/><circle cx="906" cy="62" r="2"/><circle cx="920" cy="62" r="2"/>
-    <circle cx="878" cy="76" r="2"/><circle cx="892" cy="76" r="2"/><circle cx="906" cy="76" r="2"/><circle cx="920" cy="76" r="2"/>
+  <rect x="12" y="12" width="936" height="220" rx="22" fill="url(#bg)" stroke="#d5dce8" filter="url(#shadow)"/>
+  <g clip-path="url(#panel)">
+    <rect x="480" y="12" width="468" height="220" fill="url(#dots)" mask="url(#dotmask)"/>
+    <rect x="12" y="12" width="936" height="5" fill="url(#accent)"/>
   </g>
 
-  <!-- Left identity block -->
-  <text x="54" y="72" font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="37" font-weight="760" letter-spacing="-0.9" fill="#0f172a">Firdavs Baliyev</text>
-  <text x="55" y="104" font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="650" fill="#1e293b">Cybersecurity Student · Python Backend Developer</text>
-  <text x="55" y="133" font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="500" fill="#475569">Network Security · Linux · Django · FastAPI · PostgreSQL</text>
+  <!-- Identity -->
+  <text x="54" y="76" font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="37" font-weight="760" letter-spacing="-0.9" fill="#0f172a">Firdavs Baliyev</text>
+  <text x="55" y="107" font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="650" fill="#4338ca">Cybersecurity Student · Python Backend Developer</text>
+  <text x="55" y="135" font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="500" fill="#475569">Network Security · Linux · Django · FastAPI · PostgreSQL</text>
 
-  <line x1="55" y1="153" x2="503" y2="153" stroke="#d2dae7"/>
+  <rect x="55" y="153" width="44" height="3" rx="1.5" fill="url(#accent)"/>
 
-  <text x="55" y="180" font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="520" fill="#475569">Building secure, reliable backend systems.</text>
+  <text x="55" y="183" font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="520" fill="#475569">Building secure, reliable backend systems.</text>
 
-  <g transform="translate(55 207)">
-    <circle cx="4" cy="-4" r="4" fill="#2563eb"/>
-    <text x="16" y="0" font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="520" fill="#475569">Tashkent, Uzbekistan</text>
-    <text x="157" y="0" font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#94a3b8">•</text>
-    <text x="172" y="0" font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="520" fill="#475569">TUIT · Cybersecurity</text>
+  <g transform="translate(55 208)" font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="520" fill="#64748b">
+    <text x="0" y="0">Tashkent, Uzbekistan</text>
+    <circle cx="141" cy="-4" r="1.6" fill="#94a3b8"/>
+    <text x="154" y="0">TUIT · Cybersecurity</text>
   </g>
 
   <!-- Current focus card -->
-  <rect x="558" y="47" width="342" height="151" rx="17" fill="#f7f9fd" fill-opacity="0.96" stroke="#cfd8e6"/>
-  <text x="584" y="78" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.45" fill="#6b7f9e">CURRENT FOCUS</text>
-  <line x1="584" y1="92" x2="874" y2="92" stroke="#d6deea"/>
+  <rect x="558" y="38" width="342" height="172" rx="16" fill="#ffffff" stroke="#d9dff0" filter="url(#cardshadow)"/>
+  <text x="584" y="68" font-family="JetBrains Mono, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.45" fill="#6b7f9e">CURRENT FOCUS</text>
+  <line x1="584" y1="80" x2="874" y2="80" stroke="#e2e8f0"/>
 
-  <text x="584" y="129" font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#4f46e5">Network Security + CTFs</text>
+  <g font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#1e293b">
+    <rect x="584" y="96" width="8" height="8" rx="2.5" fill="#2563eb"/>
+    <text x="603" y="105">Network security &amp; Linux</text>
+    <rect x="584" y="120" width="8" height="8" rx="2.5" fill="#4f46e5"/>
+    <text x="603" y="129">CTFs &amp; traffic analysis</text>
+    <rect x="584" y="144" width="8" height="8" rx="2.5" fill="#7c3aed"/>
+    <text x="603" y="153">Django &amp; secure APIs</text>
+  </g>
 
-  <text x="584" y="158" font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="520" fill="#475569">Hands-on labs, CTFs and real projects.</text>
-
-  <!-- Equal style pills -->
-  <g transform="translate(584 176)" font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.8" font-weight="650">
-    <rect x="0" y="0" width="70" height="25" rx="8" fill="#eef2f7" stroke="#cbd5e1"/>
-    <text x="35" y="16.5" text-anchor="middle" fill="#334155">Python</text>
-
-    <rect x="78" y="0" width="72" height="25" rx="8" fill="#eef2f7" stroke="#cbd5e1"/>
-    <text x="114" y="16.5" text-anchor="middle" fill="#334155">Django</text>
-
-    <rect x="158" y="0" width="74" height="25" rx="8" fill="#eef2f7" stroke="#cbd5e1"/>
-    <text x="195" y="16.5" text-anchor="middle" fill="#334155">Linux</text>
+  <!-- Availability -->
+  <g transform="translate(584 170)">
+    <rect x="0" y="0" width="252" height="26" rx="13" fill="#ecfdf5" stroke="#a7f3d0"/>
+    <circle cx="15" cy="13" r="4" fill="#10b981"/>
+    <text x="27" y="17.2" font-family="Inter, SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="650" fill="#047857">Open to cybersecurity internships</text>
   </g>
 </svg>

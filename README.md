@@ -1,4 +1,4 @@
-<img alt="Firdavs Baliyev — Cybersecurity Student and Python Backend Developer" src="https://raw.githubusercontent.com/Bol-F/Bol-F/main/assets/hero-dark.svg?v=cv-2026-12b" width="100%">
+<img alt="Firdavs Baliyev — Cybersecurity Student and Python Backend Developer" src="https://raw.githubusercontent.com/Bol-F/Bol-F/main/assets/hero-light.svg?v=cv-2026-12c" width="100%">
 
 <p align="center">
   <a href="mailto:bolievfirdavs0@gmail.com"><img src="https://img.shields.io/badge/Email-bolievfirdavs0%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
